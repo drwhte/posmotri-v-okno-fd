@@ -1,5 +1,5 @@
-#Posmotri-v-okno-fd#
+# Posmotri-v-okno-fd #
 ------
-Проект 2го спринта
+Проект 2-го спринта
 ------
 [Ссылка на проект](https://github.com/drwhte/posmotri-v-okno-fd) 
